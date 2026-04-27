@@ -97,10 +97,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     /* --- ACT 2: SWIPE CARDS --- */
     const swipeData = [
-        { q: "Do birds hunt bears?", ans: false, fact: "Bears are apex predators. Birds are too small to hunt them!", img: "https://images.unsplash.com/photo-1550259114-ad7188f0a966?auto=format&fit=crop&w=600&q=80" },
-        { q: "Are tigers an endangered species?", ans: true, fact: "Yes, there are fewer than 4,000 wild tigers left globally.", img: "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=600&q=80" },
-        { q: "Are dinosaurs extinct?", ans: true, fact: "They went extinct about 65 million years ago!", img: "https://images.unsplash.com/photo-1518355688562-b9ea1eb352ac?auto=format&fit=crop&w=600&q=80" },
-        { q: "Is a desert a natural habitat for a camel?", ans: true, fact: "Camels have adaptations like humps to survive long periods without water.", img: "https://images.unsplash.com/photo-1541851224-4f40f2b24bd1?auto=format&fit=crop&w=600&q=80" },
+        { q: "Do birds hunt bears?", ans: false, fact: "Bears are apex predators. Birds are too small to hunt them!", img: "https://cdn.britannica.com/10/250610-050-BC5CCDAF/Zebra-finch-Taeniopygia-guttata-bird.jpg" },
+        { q: "Are tigers an endangered species?", ans: true, fact: "Yes, there are fewer than 4,000 wild tigers left globally.", img: "https://transforms.stlzoo.org/production/animals/amur-tiger-01-01.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1658935145&s=3f977c2779afe21880458218dd6e16ba" },
+        { q: "Are dinosaurs extinct?", ans: true, fact: "They went extinct about 65 million years ago!", img: "https://static.scientificamerican.com/dam/m/1f562bfed9aecd81/original/sa0924Bala01b.jpg?m=1722458302.515&crop=1%3A1%2Csmart&w=1000" },
+        { q: "Is a desert a natural habitat for a camel?", ans: true, fact: "Camels have adaptations like humps to survive long periods without water.", img: "https://www.pbs.org/wnet/nature/files/2020/09/wolfgang-hasselmann-YAIGmqV4dFc-unsplash-scaled.jpg" },
         { q: "Are dogs rare?", ans: false, fact: "Dogs are one of the most common domestic animals in the world.", img: "https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80" },
         { q: "If something is natural, is it made by humans?", ans: false, fact: "Natural means existing in or caused by nature; not made by humankind.", img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80" }
     ];
