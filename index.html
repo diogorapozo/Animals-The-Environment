@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals & The Environment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Poppins:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Animals & The Environment</h1>
+        <p>Interactive Learning Module</p>
+    </header>
+
+    <nav class="tabs-nav">
+        <button class="tab-btn active" data-target="tab-phonetics"><i class="fa-solid fa-ear-listen"></i> 1. Sounds</button>
+        <button class="tab-btn" data-target="tab-swipe"><i class="fa-solid fa-layer-group"></i> 2. Fact or Fiction</button>
+        <button class="tab-btn" data-target="tab-action"><i class="fa-solid fa-microchip"></i> 3. Action Plan</button>
+    </nav>
+
+    <main class="tabs-container">
+
+        <section id="tab-phonetics" class="tab-content active">
+            <div class="activity-header">
+                <h2>Activity 1: Sound Match</h2>
+                <p>Listen to the base word and pay attention to the <strong>underlined</strong> sound. Drag the matching word into the box.</p>
+            </div>
+            
+            <div class="phonetics-game">
+                <div class="base-word-container">
+                    <button id="play-sound-btn"><i class="fa-solid fa-volume-high"></i></button>
+                    <span id="base-word-display">R<u>A</u>RE</span>
+                </div>
+
+                <div class="drop-zone" id="sound-drop-zone">
+                    <span>Drop matching word here</span>
+                </div>
+
+                <div class="draggable-options" id="draggable-options"></div>
+                
+                <button id="next-sound-btn" style="display: none;">Next Word <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section id="tab-swipe" class="tab-content">
+            <div class="activity-header">
+                <h2>Activity 2: Fact or Fiction</h2>
+                <p>Swipe <strong>RIGHT</strong> for Yes/Fact. Swipe <strong>LEFT</strong> for No/Fiction.</p>
+            </div>
+
+            <div class="swipe-container">
+                <div id="card-stack"></div>
+                <div class="swipe-actions">
+                    <button id="btn-no"><i class="fa-solid fa-xmark"></i></button>
+                    <button id="btn-yes"><i class="fa-solid fa-check"></i></button>
+                </div>
+            </div>
+
+            <div id="fact-modal" class="modal hidden">
+                <div class="modal-content">
+                    <h3 id="modal-result">Correct!</h3>
+                    <p id="modal-fact"></p>
+                    <button id="modal-next-btn">Next Card</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-action" class="tab-content">
+            <div class="activity-header">
+                <h2>Activity 3: Environmental Committee</h2>
+                <p>Configure the system to deploy your action plan.</p>
+            </div>
+
+            <div class="tech-panel">
+                <div class="spinners-wrapper">
+                    <div class="spinner-box">
+                        <div class="spinner-title">TARGET SPECIES</div>
+                        <div class="picker-container" id="species-spinner">
+                            <div class="picker-pad"></div>
+                            <div class="picker-item" data-value="TIGER">🐅 TIGER</div>
+                            <div class="picker-item" data-value="PANDA">🐼 PANDA</div>
+                            <div class="picker-item" data-value="CAMEL">🐪 CAMEL</div>
+                            <div class="picker-item" data-value="BIRD">🦅 BIRD</div>
+                            <div class="picker-item" data-value="ELEPHANT">🐘 ELEPHANT</div>
+                            <div class="picker-pad"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="spinner-box">
+                        <div class="spinner-title">ASSIGNED ROLE</div>
+                        <div class="picker-container" id="role-spinner">
+                            <div class="picker-pad"></div>
+                            <div class="picker-item" data-value="GOVERNMENT">🏛️ GOV</div>
+                            <div class="picker-item" data-value="CORPORATION">🏢 CORP</div>
+                            <div class="picker-item" data-value="ZOO">🦁 ZOO</div>
+                            <div class="picker-item" data-value="LOCAL POLICE">🚓 POLICE</div>
+                            <div class="picker-item" data-value="CITIZENS">🧑‍🤝‍🧑 CITIZENS</div>
+                            <div class="picker-pad"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-display">
+                    <div class="scan-line"></div>
+                    <div class="tech-row"><span>> TARGET_LOCK:</span> <span id="tech-species" class="tech-value highlight">AWAITING INPUT</span></div>
+                    <div class="tech-row"><span>> ACTIVE_PROTOCOL:</span> <span id="tech-role" class="tech-value highlight">AWAITING INPUT</span></div>
+                    <div class="tech-row"><span>> SYSTEM_STATUS:</span> <span class="tech-value text-green">READY FOR DEPLOYMENT</span></div>
+                </div>
+
+                <div class="plan-editor">
+                    <h3>Draft your Action Plan</h3>
+                    <textarea id="action-plan-text" placeholder="Write 2-3 sentences detailing your plan..."></textarea>
+                    <div class="editor-actions">
+                        <button id="check-grammar-btn" class="action-btn outline"><i class="fa-solid fa-spell-check"></i> Check Grammar</button>
+                        <button id="deploy-plan-btn" class="action-btn solid"><i class="fa-solid fa-rocket"></i> Deploy Plan</button>
+                    </div>
+                    <div id="grammar-feedback"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
